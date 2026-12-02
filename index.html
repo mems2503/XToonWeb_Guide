@@ -432,13 +432,14 @@
           • <b>📍 This Frame (Precision Scope):</b> Automatically pauses playback at your current timeline frame. Any brush strokes, erasures, or edits you apply will affect only that specific paused frame, leaving the rest of the clip untouched.</span>
         </div>
 
-        <div class="faq-box">
-          <b>7. How do 'Magic Click' and 'Select Mask' work for precision sprite recoloring and shading?</b>
-          <span>Module 1 offers two intelligent selection workflows depending on your artistic needs:<br>
-          • <b>Magic Click (Instant Flood-Fill):</b> In 'Transparent' mode, clicking any pixel instantly erases all contiguous matching colors within your chosen tolerance; in 'Replace Color' mode, it flood-fills that entire color region with a flat brush color in a single click.<br>
-          • <b>Select Mask:</b> Clicking <b>'🎯 Select Mask'</b> instantly activates an intelligent contextual preset—automatically calibrating the tolerance to <b>15</b> to prevent color bleeding across light skin tones, clothing, and backgrounds. Clicking any body part locks that entire zone inside an animated neon-cyan dotted boundary (Marching Ants). Once locked, you can freely paint with the <b>Paint Brush</b> across as many strokes and colors as you like—paint is strictly isolated inside the boundary with zero overspray!<br>
-          • <b>Auto-Restoring Tolerance on Deselect:</b> Pressing <b>Esc</b> or clicking <b>'❌ Deselect Mask'</b> immediately clears the boundary and automatically restores your tolerance back to <b>35</b> for effortless background cutouts!</span>
-        </div>
+          <div class="faq-box">
+            <b>7. How do 'Magic Click', 'Lasso Tool', and 'Select Mask' work for cutouts, color replacement, and precision shading?</b>
+            <span>Module 1 provides three precision selection and cutout workflows—alongside calibrated brush sizing—depending on your editing goal:<br>
+            • <b>Magic Click (Instant Flood-Fill):</b> In <b>Transparent</b> mode, clicking any pixel instantly erases all contiguous matching colors within your tolerance; in <b>Replace</b> mode, it flood-fills that entire matching region with your chosen brush color in one click.<br>
+            • <b>✂️ Lasso Tool (Freehand Instant Cut/Fill &amp; 7 Geometric Shapes):</b> Choose <b>Freehand</b> to draw a loop and immediately erase (<i>Transparent</i> mode) or fill with color (<i>Replace</i> mode) on release—honoring both <i>All Frames</i> / <i>This Frame</i> scopes and any active <i>Lasso Protect</i> shield. Or select any of the <b>7 Geometric Shapes</b> (<i>Rectangle, Square, Triangle, Pentagon, Hexagon, Circle, Ellipse</i>) to create an adjustable cyan dashed preview: hover inside to <b>Move</b>, grab corners/edges for contour-aware <b>Magnetic Stretch</b>, or dial exact dimensions with the <b>1px 📐 Size</b> slider (<code>- / +</code>), then click <b>✂️ Apply Cut</b> (or press <b>Enter</b>) to cut or color-fill the exact final shape!<br>
+            • <b>Select Mask (Constrained Shading):</b> Clicking <b>'🎯 Select Mask'</b> auto-calibrates tolerance to <b>15</b> to prevent color bleeding. Clicking any zone locks it inside an animated neon-cyan boundary (Marching Ants) so you can shade freely with the <b>Paint Brush</b> with zero overspray. Pressing <b>Esc</b> or <b>'❌ Deselect Mask'</b> clears the boundary and restores tolerance to <b>35</b>.<br>
+            • <b>Precision Brush &amp; Eraser Sizing:</b> The <b>Size</b> slider uses a smooth non-linear power curve (<code>1px</code> to <code>2500px</code>)—giving ultra-fine 1px control at small sizes and fast green-screen fills at large sizes—paired with a direct numeric input box, mouse-wheel fine stepping, and live <b>[</b> / <b>]</b> canvas shortcuts.</span>
+          </div>
 
           <div class="faq-box">
             <b>8. How does the 'Lasso Protect' shield work for armor protection, 1-click circle cropping, and online rotoscoping (Green/Blue Screen maker)?</b>
@@ -598,14 +599,15 @@
         <!-- SECTION 5 -->
         <div class="faq-section-badge" style="color: #2ed573;">💾 Exporting, Shortcuts & Commercial Licensing</div>
 
-        <div class="faq-box">
-          <b>31. What keyboard shortcuts and precision controls are supported?</b>
-          <span>• <b>Ctrl + S:</b> Instantly save and download your complete workspace project file (<code>.json</code>) directly to your local computer.<br>
-          • <b>Ctrl + D:</b> Duplicate and clone the currently selected layer with all properties and settings intact (Module 2).<br>
-          • <b>Ctrl + Z:</b> Undo previous edits, drawing strokes, or layer movements.<br>
-          • <b>Ctrl + Y</b> or <b>Ctrl + Shift + Z:</b> Redo canceled actions.<br>
-          • <b>Mouse Scroll Wheel:</b> Hover your cursor over any numeric slider (Tolerance, Rotation, Joint Scale, Duration) and scroll your wheel to make ultra-fine 1-pixel or 1-degree precision adjustments.</span>
-        </div>
+          <div class="faq-box">
+            <b>31. What keyboard shortcuts and precision controls are supported?</b>
+            <span>• <b>[ and ] Keys:</b> Shrink (<code>[</code>) or enlarge (<code>]</code>) the Paint Brush, Eraser, or Smudge size live while working on the canvas in Module 1.<br>
+            • <b>Enter / Esc (Cut &amp; Mask Control):</b> Press <b>Enter</b> to apply a pending geometric <i>Lasso Tool</i> cut/fill in Module 1, or press <b>Esc</b> to clear a pending shape preview or active <i>Select Mask</i>.<br>
+            • <b>Ctrl + S:</b> Instantly save and download your complete workspace project file (<code>.json</code>) directly to your local computer.<br>
+            • <b>Ctrl + D:</b> Duplicate and clone the currently selected layer with all properties and settings intact (Module 2).<br>
+            • <b>Ctrl + Z / Ctrl + Y (or Ctrl + Shift + Z):</b> Undo or redo previous edits, drawing strokes, or layer movements.<br>
+            • <b>Mouse Scroll Wheel:</b> Hover your cursor over any numeric slider or input box (Brush Size, Shield Size, Tolerance, Rotation, Joint Scale, Duration) and scroll your wheel to make ultra-fine 1-pixel or 1-degree precision adjustments.</span>
+          </div>
 
         <div class="faq-box">
           <b>32. Can I use exported GIFs and videos commercially for YouTube or mobile games?</b>
